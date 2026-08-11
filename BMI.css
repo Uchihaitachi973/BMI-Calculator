@@ -1,0 +1,43 @@
+form {
+    font-family: arial;
+    margin: 60px;
+    padding: 60px;
+    background-color: rgba(35, 169, 203, 0.348);
+}
+
+input {
+    height: 35px;
+    border-radius: 4px;
+    border: 2px rgba(0, 0, 0, 0.28) solid;
+    padding-left: 5px;
+}
+
+.bmi {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.calculate {
+    background-color: green;
+    color: white;
+    margin-top: 15px;
+    height: 35px;
+    width: 80px;
+    border: none;
+    border-radius: 3px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+    transition: transform 0.15s ease;
+    transition: width 1s ease;
+    
+}
+
+/* .calculate:hover {
+    background-color: rgba(0, 128, 0, 0.691);
+    transform: scale(1.1);
+    width: 100%;
+    background-color: red;
+    color: cyan;
+    /* height: 100%; */
+/* } */ */
